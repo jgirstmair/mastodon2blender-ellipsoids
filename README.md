@@ -86,7 +86,7 @@ Not changed: the .blend templates, the tracks, and the *Linked to Mastodon* mode
 
 ## 5. Tests
 
-Test data: `PMU0013_4thRep_SD210926_Cis_10uM_48h_Pos1_Channel638_STARDIST.mastodon`. Blender 5.3.1 (`bpy` 5.3.1, the same version as the portable Windows Blender).
+Test data: `afile.mastodon`. Blender 5.3.1 (`bpy` 5.3.1, the same version as the portable Windows Blender).
 
 1. **Real spot data:** Without a running Mastodon, `model.raw` was read directly from the .mastodon file (a ZIP archive). Format: Java block data, 84 bytes per spot = position (3 × double), timepoint (int), covariance (6 × double, order xx, xy, xz, yy, yz, zz), bounding-sphere radius² (double). The links follow (16 bytes: from, to, outIndex, inIndex).
    - 5968 spots, 5290 links, timepoints 0–13, semi-axes 0.50–10.60.
