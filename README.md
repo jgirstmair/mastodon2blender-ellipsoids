@@ -5,7 +5,7 @@ With this patch, Mastodon spots are shown in Blender as real, oriented ellipsoid
 
 Date: 2026-12-11 · tested with Blender 5.3.1  
 
-<img src="https://gitlab.mn.tu-dresden.de/pol-microscopy-image-analysis/mastodon2blender-ellipsoids/-/raw/main/Mastodon-Blender-ellipsoids.png?ref_type=heads&inline=false" width="700" alt="Spheres vs. ellipsoids">
+<img src="https://github.com/jgirstmair/mastodon2blender-ellipsoids/blob/main/Mastodon-Blender-ellipsoids.png?raw=true" width="700" alt="Spheres vs. ellipsoids">
 
 ---
 
